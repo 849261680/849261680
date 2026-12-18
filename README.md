@@ -25,4 +25,4 @@ Focused on things that are actually useful.
 
 ![Token Heatmap](heatmap.svg)
 
-<!-- tokenheat-sync: 2026-09-16T09:49:09+08:00 -->
+<!-- tokenheat-sync: 2026-12-18T22:29:31+08:00 -->
